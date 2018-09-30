@@ -1,6 +1,6 @@
 # Bar memory leak bug
 
->Please refer to the Dependencies section to see whether a package for i3-gaps is available for your distribution. If not, >you can install i3-gaps roughly as follows. Please note that these are instructions aimed at package maintainers. We don't >intend users to compile from source on their own.
+>Please refer to the Dependencies section to see whether a package for i3-gaps is available for your distribution. If not, you can install i3-gaps roughly as follows. Please note that these are instructions aimed at package maintainers. We don't intend users to compile from source on their own.
 >
 >Questions regarding the compilation will only be answered in the following cases:
 >
