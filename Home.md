@@ -7,7 +7,7 @@
 >You are working on providing a package for i3-gaps.
 >You need to compile from source to debug an issue in the latest version.
 >You have pinged your distribution's package maintainers to provide a proper package and can link to that request.
->If one of these cases apply to you, please mention this in your issue. Other questions regarding how to compile (rather than >a bug in the compilation) will be closed.
+>If one of these cases apply to you, please mention this in your issue. Other questions regarding how to compile (rather than a bug in the compilation) will be closed.
 >
 >cd /path/where/you/want/the/repository
 >
@@ -25,4 +25,4 @@
 >../configure --prefix=/usr --sysconfdir=/etc --disable-sanitizers <br />
 >make <br />
 >sudo make install <br />
->If you haven't installed i3 before, you will likely get compilation errors due to missing packages. To solve that, install >all required dependencies as listed in the section below and rerun make && sudo make install
+>If you haven't installed i3 before, you will likely get compilation errors due to missing packages. To solve that, install all required dependencies as listed in the section below and rerun make && sudo make install
